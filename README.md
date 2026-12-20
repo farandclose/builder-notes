@@ -14,6 +14,14 @@ So every pull request I merge now carries a short product note: the user problem
 
 [Set it up for yourself](practices/product-context-in-prs/)
 
+### Multi-agent product development loop
+
+Building through agents without reading code yourself makes trust, not speed, the real bottleneck. It is easy for one model to grade its own homework, guess a layout before you agree on it, or quietly weaken a test just to get a green checkmark.
+
+This practice gives you one portable operating loop that lives in git: four tool-agnostic skills (`idea-filer`, `issue-groomer`, `issue-builder`, `pr-reviewer`), a three-level sizing gate before coding starts, risk-tiered cross-vendor review with a two-round cap, and a separate model-routing file you can tune without touching your skills. Start with one open PR at a time, reuse green CI, and keep merge decisions in your own hands.
+
+[Set it up for yourself](practices/multi-agent-product-loop/)
+
 ## If you try one
 
 Make it yours. If it breaks or you find a better way, open an issue. I'd genuinely like to know.
